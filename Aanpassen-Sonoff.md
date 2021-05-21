@@ -38,9 +38,9 @@ Open Sonoff Basic en soldeer de connecties op de voorbehouden plaats.
 
 Zie voor meer uitleg :
  
-https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html with PSU
+https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html 
 
-Of 
+with PSU Of 
 
 https://tasmota.github.io/docs/Getting-Started/
 
@@ -111,7 +111,8 @@ wget -qO- http://tasmota_8be4af-1199/cm?cmnd=Status%202 | python -c 'import sys,
 
 
 
-Voor verdere URL en mogelijke knelpunten voor het installeren van Tasmota op Sonoff zie bijlage : Software - 01 - 05 Flash Tasmota op Sonoff Basic
+Voor verdere URL en mogelijke knelpunten voor het installeren van Tasmota op Sonoff 
+zie bijlage : Software - 01 - 05 Flash Tasmota op Sonoff Basic
 
 
 

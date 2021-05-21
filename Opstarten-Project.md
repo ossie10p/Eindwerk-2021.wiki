@@ -123,16 +123,17 @@ ALLEMAAL
 
 
 # Stap 7
-Maak een communicatieplan
-O Hoe geeft u bekendheid aan het project? Welke activiteiten kunt u gebruiken?O Wat wilt u met communicatie bereiken ?		
+
+## Maak een communicatieplan
+## O Hoe geeft u bekendheid aan het project? Welke activiteiten kunt u gebruiken?O Wat wilt u met communicatie bereiken ?		
 N.V.T.
-O Op wie richt u zich ?		
+## O Op wie richt u zich ?		
 Mijzelf.
-O Wat is de boodschap ?		
+## O Wat is de boodschap ?		
 Nuttig bezig blijven.
-O Welke communicatiemiddelen zet u in, hoe en wanneer ?			
+## O Welke communicatiemiddelen zet u in, hoe en wanneer ?			
 N.V.T.
-O Welke mogelijkheden zijn er voor ‘free publicity’ ?		
+## O Welke mogelijkheden zijn er voor ‘free publicity’ ?		
 N.V.T.
 
 # Stap 8

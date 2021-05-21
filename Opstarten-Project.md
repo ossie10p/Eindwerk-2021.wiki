@@ -9,18 +9,20 @@ De oorspronkelijke lijst is te vinden in de bijlage sectie. ( projeck - 00 – 0
 ## O past het project bij (ons) Mij ? Bij visie, taken, doelen of andere projecten ?
 Ja, Ja en Ja. Tijdsgebrek kan een probleem zijn.
 ## O voeren anderen vergelijkbare projecten uit? Waarom kunnen wij het beter? Zijn er goede voorbeelden waar we van kunnen leren?,		
-Natuurlijk, Niet beter maar wat je zelf doet geef voldoening en een doel.
-## O is er draagvlak voor het project? Waarom wel? Waarom niet?	Ja, ik heb toch veel tijd nu, Eventueel conflict met andere bezigheden.	
+> Natuurlijk, Niet beter maar wat je zelf doet geef voldoening en een doel.
+## O is er draagvlak voor het project? Waarom wel? Waarom niet?	
+Ja, ik heb toch veel tijd nu, 
+Eventueel conflict met andere bezigheden.	
 ## O Wat levert een eerste inschatting van tijd, middelen en geld op?	
 Met de juiste spreiding van alle genoemde punten, zie ik het wel zitten.
 ## O Wat zegt een SWOt-analyse over kansen en bedreigingen?
-SWOt = STERKTE ZWAKTE analyse	
-Sterktes = grote zelfvoldoening, verbeterd algemeen gebruiksgemak, mogelijke kostenbesparing.									
-Zwaktes = uitstelgedrag, mogelijk minder esthetisch.
-O Kan het project succes hebben? Gaan we door of niet?	
+### SWOt = STERKTE ZWAKTE analyse	
+###  Sterktes = grote zelfvoldoening, verbeterd algemeen gebruiksgemak, mogelijke kostenbesparing.									
+###  Zwaktes = uitstelgedrag, mogelijk minder esthetisch.
+## O Kan het project succes hebben? Gaan we door of niet?	
 JA !!
 
-Stap 2
+# Stap 2
 Bepaal het doel of de doelen.		
 Zo veel mogelijk automatiseren in mijn woning en aangelanden waar mogelijk  en relevant.
 O Omschrijf de (sub) doelen zo concreet mogelijk: wanneer is wat gerealiseerd?
@@ -41,14 +43,14 @@ O Omschrijf de (sub) doelen zo concreet mogelijk: wanneer is wat gerealiseerd?
         ◦ Minimale camerabewaking. 
         ◦ O Welke producten moeten worden opgeleverd?		N.V.T.
 
-Stap 3
+# Stap 3
 Bepaal de doelgroep
 O voor wie is het project bedoeld? Waarom zou het project de doelgroep aanspreken?			
 Mij , Stap 1 => SWOt
 O Maak een inschatting van de grootte van de doelgroep en het bereik van het project		
 1 pers  &  1 woning
 
-Stap 4
+# Stap 4
 Bepaal de duur van het project. ( of deelprojecten )
 O Wanneer start het project? Wanneer eindigt het project ?	
 Nu => tienjarenplan.
@@ -69,7 +71,7 @@ Het einde van een deelproject, en wanneer meerdere deelprojecten beëindigd zijn
 O Hoe wordt de voortgang bewaakt ?
 O Hoe wordt over de planning gerapporteerd ?
 
-Stap 5
+# Stap 5
 Hoe is het project georganiseerd ?
 O Wie is de rechtspersoon (stichting of vereniging) ?		
 IK
@@ -94,7 +96,7 @@ Duidelijke handleiding, zodat iedereen met het resultaat kan verder werken.
 O Hoe bewaakt u de kwaliteit van het project ?		
 Door aan den lijve vast te stellen of er al dan niet een verbeterd gemak is .
 
-Stap 6
+# Stap 6
 Maak een actieplan
 O Wat moet er gebeuren om de doelen uit stap 2 te bereiken ?		
 De nodige tijd, en de nodige kennis opdoen.
@@ -110,7 +112,7 @@ O voor welke activiteiten moet een apart draaiboek komen ?
 ALLEMAAL
 
 
-Stap 7
+# Stap 7
 Maak een communicatieplan
 O Hoe geeft u bekendheid aan het project? Welke activiteiten kunt u gebruiken?O Wat wilt u met communicatie bereiken ?		
 N.V.T.
@@ -123,7 +125,7 @@ N.V.T.
 O Welke mogelijkheden zijn er voor ‘free publicity’ ?		
 N.V.T.
 
-Stap 8
+# Stap 8
 Zet op een rij wat u nodig heeft
 O Welke materialen heeft u nodig? Kopen of huren ? 
 Aanwezige gereedschap gebruiken en het nodige zoals, Raspberry pi, sensoren, kabeleer e.a. materiaal kopen.
@@ -134,7 +136,7 @@ Alles, en in nood wat programmeerwerk.
 O Welke locatie heeft u op het oog ?		
 Dit huis, waar ik woon.
 
-Stap 9
+# Stap 9
 Maak een begroting en dekkingsplan
 O Wat is het projectbudget ?	
 1000 €
@@ -154,7 +156,7 @@ N.V.T.
 O Wie maakt de begroting? in welke administratief systeem ?		
 N.V.T.
 
-Stap 10
+# Stap 10
 Evalueer het project
 O Hoe gaat u het project evalueren? Welke onderdelen evalueert u ?	
 Alles wordt geëvalueerd aan de hand van het al dan niet vergrote of verminderde gebruiksgemak.

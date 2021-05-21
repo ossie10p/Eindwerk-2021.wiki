@@ -4,15 +4,16 @@ De oorspronkelijke lijst is te vinden in de bijlage sectie. ( projeck - 00 – 0
 # Stap 1
 ## Onderzoek of het project haalbaar is.	Ja
 ### O Hoe is het idee ontstaan? Bij wie, N.V.T. wanneer, waar?	 
-( Niet Van Toepassing  )
-Mijn idee, vanaf toen ik begon met programmeren wou ik meer doen met computers dan programmeren en spelletjes spelen of brieven schrijven.
-O past het project bij (ons) Mij ? Bij visie, taken, doelen of andere projecten ?Ja, Ja en Ja. Tijdsgebrek kan een probleem zijn.
-O voeren anderen vergelijkbare projecten uit? Waarom kunnen wij het beter? Zijn er goede voorbeelden waar we van kunnen leren?,		
+( **N**iet **V**an **T**oepassing  )
+> Mijn idee, vanaf toen ik begon met programmeren wou ik meer doen met computers dan programmeren en spelletjes spelen of brieven schrijven.
+## O past het project bij (ons) Mij ? Bij visie, taken, doelen of andere projecten ?
+Ja, Ja en Ja. Tijdsgebrek kan een probleem zijn.
+## O voeren anderen vergelijkbare projecten uit? Waarom kunnen wij het beter? Zijn er goede voorbeelden waar we van kunnen leren?,		
 Natuurlijk, Niet beter maar wat je zelf doet geef voldoening en een doel.
-O is er draagvlak voor het project? Waarom wel? Waarom niet?	Ja, ik heb toch veel tijd nu, Eventueel conflict met andere bezigheden.	
-O Wat levert een eerste inschatting van tijd, middelen en geld op?	
+## O is er draagvlak voor het project? Waarom wel? Waarom niet?	Ja, ik heb toch veel tijd nu, Eventueel conflict met andere bezigheden.	
+## O Wat levert een eerste inschatting van tijd, middelen en geld op?	
 Met de juiste spreiding van alle genoemde punten, zie ik het wel zitten.
-O Wat zegt een SWOt-analyse over kansen en bedreigingen?
+## O Wat zegt een SWOt-analyse over kansen en bedreigingen?
 SWOt = STERKTE ZWAKTE analyse	
 Sterktes = grote zelfvoldoening, verbeterd algemeen gebruiksgemak, mogelijke kostenbesparing.									
 Zwaktes = uitstelgedrag, mogelijk minder esthetisch.

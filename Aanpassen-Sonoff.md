@@ -1,7 +1,8 @@
 
 Flash Tasmota op Sonoff Basic.
 
-Gebaseerd op 
+Gebaseerd op:
+
 https://tasmota.github.io/docs/Flash-Sonoff-using-Raspberry-Pi/
 https://github.com/pindanet/Raspberry#flash-tasmota-on-sonoff-basic
 
@@ -35,7 +36,8 @@ Open Sonoff Basic en soldeer de connecties op de voorbehouden plaats.
 ￼
 
 
-Zie voor meer uitleg : 
+Zie voor meer uitleg :
+ 
 https://www.sigmdel.ca/michel/ha/sonoff/flashing_sonoff_en.html with PSU
 
 Of 

@@ -1,10 +1,9 @@
 In een poging om alles zo goed en vlot mogelijk te doen heb ik onderstaande leidraad ingevuld en zo veel mogelijk gevolgd. 
 De oorspronkelijke lijst is te vinden in de bijlage sectie. ( projeck - 00 – 00 )
 
-
-## Stap 1
-# Onderzoek of het project haalbaar is.	Ja
-O Hoe is het idee ontstaan? Bij wie, N.V.T. wanneer, waar?	 
+# Stap 1
+## Onderzoek of het project haalbaar is.	Ja
+### O Hoe is het idee ontstaan? Bij wie, N.V.T. wanneer, waar?	 
 ( Niet Van Toepassing  )
 Mijn idee, vanaf toen ik begon met programmeren wou ik meer doen met computers dan programmeren en spelletjes spelen of brieven schrijven.
 O past het project bij (ons) Mij ? Bij visie, taken, doelen of andere projecten ?Ja, Ja en Ja. Tijdsgebrek kan een probleem zijn.
